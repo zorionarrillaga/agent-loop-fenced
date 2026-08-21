@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Loop artifacts: ledgers, materialised split CSVs, winning programs
+runs/
+*.tsv
+!lineage/*.tsv
+
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,72 @@
+{
+  "what_this_is": "The twelve accepted programs from the original run, in order, exactly as the agent wrote them. Extracted file-by-file from that run's commit ledger; no repository history, no data, no credentials came with them.",
+  "recorded_objective": "out-of-sample Sharpe on the last two of five chronological periods",
+  "recorded_scores_are_not_reproducible_here": "The bars that produced these numbers are not in this repository. They are quoted because they are the run's own ledger, and because their shape -- the size and timing of the jumps -- is the evidence. Running these programs on the synthetic data shipped here produces different numbers, as it must.",
+  "generations": [
+    {
+      "file": "gen00.py",
+      "recorded_score": null,
+      "note": "initial setup; contains a chained-comparison bug the next commit fixed. compile() accepts it with a SyntaxWarning, which is exactly why the harness also needs a static check and crash containment rather than a syntax gate alone"
+    },
+    {
+      "file": "gen01.py",
+      "recorded_score": -0.1615,
+      "note": "manual fix: widen the maximum opening range"
+    },
+    {
+      "file": "gen02.py",
+      "recorded_score": 0.6515,
+      "hypothesis": "Switch direction from both to long only"
+    },
+    {
+      "file": "gen03.py",
+      "recorded_score": 0.8831,
+      "hypothesis": "Reduce the take-profit multiplier from 1.5 to 1.0"
+    },
+    {
+      "file": "gen04.py",
+      "recorded_score": 1.7575,
+      "hypothesis": "Extend the session window close"
+    },
+    {
+      "file": "gen05.py",
+      "recorded_score": 1.8188,
+      "hypothesis": "Reduce the stop buffer to zero"
+    },
+    {
+      "file": "gen06.py",
+      "recorded_score": 2.8097,
+      "hypothesis": "Shorten the volume lookback from 20 to 10 bars"
+    },
+    {
+      "file": "gen07.py",
+      "recorded_score": 11.1336,
+      "hypothesis": "Halve the maximum opening range from 200 to 100 points"
+    },
+    {
+      "file": "gen08.py",
+      "recorded_score": 19.4169,
+      "hypothesis": "Require the whole breakout bar above the range boundary"
+    },
+    {
+      "file": "gen09.py",
+      "recorded_score": 31.5133,
+      "hypothesis": "Lengthen the opening range from 15 to 30 bars"
+    },
+    {
+      "file": "gen10.py",
+      "recorded_score": 36.3469,
+      "hypothesis": "Reduce the take-profit multiplier from 1.0 to 0.75"
+    },
+    {
+      "file": "gen11.py",
+      "recorded_score": 53.8278,
+      "hypothesis": "Reduce the take-profit multiplier from 0.75 to 0.5"
+    },
+    {
+      "file": "gen12.py",
+      "recorded_score": 54.0271,
+      "hypothesis": "Reduce the volume filter multiplier from 1.5 to 1.2"
+    }
+  ]
+}

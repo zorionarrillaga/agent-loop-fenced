@@ -1,0 +1,10 @@
+# Runtime
+numpy>=1.24
+pandas>=2.0
+
+# Tests
+pytest>=7.4
+
+# Note: fenced_loop.statistics deliberately depends on the standard library
+# only. The normal CDF and its inverse are implemented there rather than
+# imported from scipy, so the statistics module can be vendored on its own.
